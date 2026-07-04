@@ -36,7 +36,7 @@ public class RestaurantController {
     public String getBill(@PathVariable int table){
         return restService.getBill(table);
     }
-    @PutMapping("/order")
+    @PutMapping("/extraOrder")
     public String addExtraOrder(@RequestBody Order order){
         return restService.addExtraOrder(order);
     }
